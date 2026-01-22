@@ -1,0 +1,6 @@
+feature,test,statistic,p_value
+thalach,Mann-Whitney U,16399.0,1.6752901829136057e-13
+oldpeak,Mann-Whitney U,5833.5,1.5386103059956739e-12
+age,Mann-Whitney U,7916.5,3.672541004211364e-05
+trestbps,Mann-Whitney U,9292.5,0.023459596107723604
+chol,Mann-Whitney U,9492.0,0.04668917507430684
